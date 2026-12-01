@@ -1,7 +1,7 @@
 {
   "ok": true,
   "somente_leitura": true,
-  "atualizado_em": "2026-11-30T11:38:23.647Z",
+  "atualizado_em": "2026-12-01T00:21:26.348Z",
   "categorias": [
     {
       "categoria": 1,
@@ -175,157 +175,157 @@
           "posicao": 1,
           "nome": "KAMILLY DOS SANTOS CLITO DA SILVA",
           "turma": "51",
-          "leituraAtual": "L1",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": true
         },
         {
           "posicao": 2,
-          "nome": "MELANY PRESTES FALLER",
-          "turma": "61",
-          "leituraAtual": "L1",
+          "nome": "EDUARDA OLIVEIRA DE OLIVEIRA",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": true
         },
         {
           "posicao": 3,
-          "nome": "ANTHONIA DA SILVA LUCAS",
-          "turma": "41",
-          "leituraAtual": "L1",
+          "nome": "BERNARDO RIBEIRO FRAGA",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": true
         },
         {
           "posicao": 4,
-          "nome": "SAIMON MADRID NUNES",
-          "turma": "61",
-          "leituraAtual": "L1",
+          "nome": "ALANA IRIBARREM DE VARGAS",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": true
         },
         {
           "posicao": 5,
-          "nome": "ALYCE ANDRADE SANTOS",
-          "turma": "61",
-          "leituraAtual": "L1",
+          "nome": "MONIQUE DOS SANTOS FISCHER",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": true
         },
         {
           "posicao": 6,
-          "nome": "DORIAN MAGAIVER OLIVEIRA DE LIMA",
-          "turma": "41",
-          "leituraAtual": "L1",
+          "nome": "JULIANA ANDRADE MORAIS",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": true
         },
         {
           "posicao": 7,
-          "nome": "ESTELLA MOURA ANTONIO",
+          "nome": "ANTONIA STENGER FRAGA",
           "turma": "51",
-          "leituraAtual": "L1",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 8,
-          "nome": "SOFIA MARQUES LOURENÇO",
-          "turma": "61",
-          "leituraAtual": "L1",
+          "nome": "GUSTAVO TRINDADE SOARES",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 9,
-          "nome": "BENJAMIN ZUANAZZI DE LIMA",
-          "turma": "41",
-          "leituraAtual": "L1",
+          "nome": "ANA LAURA RAUPP SOUZA",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 10,
-          "nome": "LÍVIA MARTIN GAMA",
-          "turma": "61",
-          "leituraAtual": "L1",
+          "nome": "BERNARDO DA SILVA GODOI",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 11,
-          "nome": "EDUARDA CHAGAS MEDINA",
+          "nome": "KASSIANE ROSA SILVEIRA",
           "turma": "51",
-          "leituraAtual": "L1",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 12,
-          "nome": "EMANUELLE PRATES GUIMARÃES",
-          "turma": "41",
-          "leituraAtual": "L1",
+          "nome": "EVA APARECIDA SILVEIRA DA SILVA",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 13,
-          "nome": "RAYANE DOS SANTOS MARTINS",
-          "turma": "61",
-          "leituraAtual": "L1",
+          "nome": "BRAYAN SILVA DA SILVA",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 14,
-          "nome": "PAULA FERREIRA DE CARVALHO",
-          "turma": "61",
-          "leituraAtual": "L1",
+          "nome": "ARTHUR MALTA PAVÃO",
+          "turma": "51",
+          "leituraAtual": "L2",
           "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 15,
-          "nome": "BERNARDO RIBEIRO FRAGA",
-          "turma": "51",
+          "nome": "MELANY PRESTES FALLER",
+          "turma": "61",
           "leituraAtual": "L1",
           "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 16,
-          "nome": "VINYCIUS GABRYEL DE FRAGA SANTANA",
-          "turma": "61",
-          "leituraAtual": "L1",
-          "variacao": 0,
-          "destaque": false
-        },
-        {
-          "posicao": 17,
-          "nome": "ALICE FLORES DA SILVA",
+          "nome": "ANTHONIA DA SILVA LUCAS",
           "turma": "41",
           "leituraAtual": "L1",
           "variacao": 0,
           "destaque": false
         },
         {
-          "posicao": 18,
-          "nome": "KEMILLI LEMOS DA SILVA",
-          "turma": "51",
-          "leituraAtual": "L1",
-          "variacao": 0,
-          "destaque": false
-        },
-        {
-          "posicao": 19,
-          "nome": "LAVÍNIA DA ROCHA STREVENSKI",
+          "posicao": 17,
+          "nome": "SAIMON MADRID NUNES",
           "turma": "61",
           "leituraAtual": "L1",
           "variacao": 0,
           "destaque": false
         },
         {
+          "posicao": 18,
+          "nome": "ALYCE ANDRADE SANTOS",
+          "turma": "61",
+          "leituraAtual": "L1",
+          "variacao": 0,
+          "destaque": false
+        },
+        {
+          "posicao": 19,
+          "nome": "DORIAN MAGAIVER OLIVEIRA DE LIMA",
+          "turma": "41",
+          "leituraAtual": "L1",
+          "variacao": 0,
+          "destaque": false
+        },
+        {
           "posicao": 20,
-          "nome": "MIGUEL BARCELOS SILVA",
+          "nome": "ESTELLA MOURA ANTONIO",
           "turma": "51",
           "leituraAtual": "L1",
           "variacao": 0,

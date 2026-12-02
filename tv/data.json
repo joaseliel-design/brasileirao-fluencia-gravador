@@ -1,14 +1,14 @@
 {
   "ok": true,
   "somente_leitura": true,
-  "atualizado_em": "2026-12-01T16:19:19.423Z",
+  "atualizado_em": "2026-12-02T13:58:28.290Z",
   "categorias": [
     {
       "categoria": 1,
       "ranking": [
         {
           "posicao": 1,
-          "nome": "JOAO PAULO DOS SANTOS FRAGA",
+          "nome": "MARIA FERNANDA DE SOUZA PEREIRA DA SILVA",
           "turma": "21",
           "leituraAtual": "L2",
           "variacao": 0,
@@ -16,7 +16,7 @@
         },
         {
           "posicao": 2,
-          "nome": "CARLOS MIGUEL DA COSTA ROCHA",
+          "nome": "PEDRO HENRIQUE DUARTE MARTINS",
           "turma": "21",
           "leituraAtual": "L2",
           "variacao": 0,
@@ -24,7 +24,7 @@
         },
         {
           "posicao": 3,
-          "nome": "ANA CLARA SANTOS PATZOLD",
+          "nome": "JOAO PAULO DOS SANTOS FRAGA",
           "turma": "21",
           "leituraAtual": "L2",
           "variacao": 0,
@@ -32,138 +32,138 @@
         },
         {
           "posicao": 4,
-          "nome": "MATHEUS ENRIQUE DOS SANTOS DA SILVA",
+          "nome": "CARLOS MIGUEL DA COSTA ROCHA",
           "turma": "21",
           "leituraAtual": "L2",
-          "variacao": 19,
+          "variacao": 0,
           "destaque": true
         },
         {
           "posicao": 5,
-          "nome": "ELIEL FILIPE DA SILVA VIEIRA",
-          "turma": "31",
-          "leituraAtual": "L1",
-          "variacao": -1,
+          "nome": "VITOR RAFAEL HOFF MARQUES",
+          "turma": "21",
+          "leituraAtual": "L2",
+          "variacao": 0,
           "destaque": true
         },
         {
           "posicao": 6,
-          "nome": "PEDRO HENRIQUE DUARTE MARTINS",
+          "nome": "ISADORA MALTA GOMES",
           "turma": "21",
-          "leituraAtual": "L1",
-          "variacao": -1,
+          "leituraAtual": "L2",
+          "variacao": 0,
           "destaque": true
         },
         {
           "posicao": 7,
-          "nome": "LAURA BEATRIZ BRINQUES VIEGAS",
-          "turma": "31",
-          "leituraAtual": "L1",
-          "variacao": -1,
+          "nome": "RICARDO GARCIA PIETSCH",
+          "turma": "21",
+          "leituraAtual": "L2",
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 8,
-          "nome": "THAINA PEDROSO MOREM",
-          "turma": "31",
-          "leituraAtual": "L1",
-          "variacao": -1,
+          "nome": "ANA CLARA SANTOS PATZOLD",
+          "turma": "21",
+          "leituraAtual": "L2",
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 9,
-          "nome": "ISABELLA LIMA DE FRAGA",
-          "turma": "31",
-          "leituraAtual": "L1",
-          "variacao": -1,
+          "nome": "MATHEUS ENRIQUE DOS SANTOS DA SILVA",
+          "turma": "21",
+          "leituraAtual": "L2",
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 10,
-          "nome": "MARIA FERNANDA DE SOUZA PEREIRA DA SILVA",
+          "nome": "MIGUEL JOSEFINO DE MATOS",
           "turma": "21",
-          "leituraAtual": "L1",
-          "variacao": -1,
+          "leituraAtual": "L2",
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 11,
-          "nome": "KAÍQUE KENDZESKI ANDRADE",
-          "turma": "31",
-          "leituraAtual": "L1",
-          "variacao": -1,
+          "nome": "VALENTINA PRATES GOULART",
+          "turma": "21",
+          "leituraAtual": "L2",
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 12,
-          "nome": "MARIA GABRIELA ROLDÃO GONÇALVES",
-          "turma": "31",
-          "leituraAtual": "L1",
-          "variacao": -1,
+          "nome": "YSADORA MACHADO FRAGA",
+          "turma": "21",
+          "leituraAtual": "L2",
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 13,
-          "nome": "YURI JOSEFINO DE MATTOS",
-          "turma": "21",
-          "leituraAtual": "L2",
-          "variacao": -1,
+          "nome": "ELIEL FILIPE DA SILVA VIEIRA",
+          "turma": "31",
+          "leituraAtual": "L1",
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 14,
-          "nome": "CAIO BOHMGAHREN VARGAS",
+          "nome": "LAURA BEATRIZ BRINQUES VIEGAS",
           "turma": "31",
           "leituraAtual": "L1",
-          "variacao": -1,
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 15,
-          "nome": "LUNA VICTÓRIA GRANVILLE DE MATOS",
+          "nome": "THAINA PEDROSO MOREM",
           "turma": "31",
           "leituraAtual": "L1",
-          "variacao": -1,
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 16,
-          "nome": "ZION BENJAMIN DOS SANTOS DE OLIVEIRA",
+          "nome": "ISABELLA LIMA DE FRAGA",
           "turma": "31",
           "leituraAtual": "L1",
-          "variacao": -1,
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 17,
-          "nome": "MARIA HELENA CANUTO SANTOS",
+          "nome": "KAÍQUE KENDZESKI ANDRADE",
           "turma": "31",
           "leituraAtual": "L1",
-          "variacao": -1,
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 18,
-          "nome": "CAROLINA SANTOS GONÇALVES",
+          "nome": "MARIA GABRIELA ROLDÃO GONÇALVES",
           "turma": "31",
           "leituraAtual": "L1",
-          "variacao": -1,
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 19,
-          "nome": "LAUREN SILVA DA SILVA",
-          "turma": "31",
-          "leituraAtual": "L1",
-          "variacao": -1,
+          "nome": "YURI JOSEFINO DE MATTOS",
+          "turma": "21",
+          "leituraAtual": "L2",
+          "variacao": 0,
           "destaque": false
         },
         {
           "posicao": 20,
-          "nome": "RICARDO GARCIA PIETSCH",
-          "turma": "21",
+          "nome": "CAIO BOHMGAHREN VARGAS",
+          "turma": "31",
           "leituraAtual": "L1",
-          "variacao": -1,
+          "variacao": 0,
           "destaque": false
         }
       ]
@@ -173,6 +173,14 @@
       "ranking": [
         {
           "posicao": 1,
+          "nome": "DORIAN MAGAIVER OLIVEIRA DE LIMA",
+          "turma": "41",
+          "leituraAtual": "L2",
+          "variacao": 0,
+          "destaque": true
+        },
+        {
+          "posicao": 2,
           "nome": "KAMILLY DOS SANTOS CLITO DA SILVA",
           "turma": "51",
           "leituraAtual": "L2",
@@ -180,7 +188,7 @@
           "destaque": true
         },
         {
-          "posicao": 2,
+          "posicao": 3,
           "nome": "BENJAMIN ZUANAZZI DE LIMA",
           "turma": "41",
           "leituraAtual": "L2",
@@ -188,7 +196,7 @@
           "destaque": true
         },
         {
-          "posicao": 3,
+          "posicao": 4,
           "nome": "SOPHIA MARTIN GAMA",
           "turma": "41",
           "leituraAtual": "L2",
@@ -196,7 +204,7 @@
           "destaque": true
         },
         {
-          "posicao": 4,
+          "posicao": 5,
           "nome": "IZADORA DE SOUZA BARBOSA DOMINGUES",
           "turma": "41",
           "leituraAtual": "L2",
@@ -204,7 +212,7 @@
           "destaque": true
         },
         {
-          "posicao": 5,
+          "posicao": 6,
           "nome": "ANTHONIA DA SILVA LUCAS",
           "turma": "41",
           "leituraAtual": "L2",
@@ -212,16 +220,8 @@
           "destaque": true
         },
         {
-          "posicao": 6,
-          "nome": "EDUARDA OLIVEIRA DE OLIVEIRA",
-          "turma": "51",
-          "leituraAtual": "L2",
-          "variacao": 0,
-          "destaque": true
-        },
-        {
           "posicao": 7,
-          "nome": "BERNARDO RIBEIRO FRAGA",
+          "nome": "KEMILLI LEMOS DA SILVA",
           "turma": "51",
           "leituraAtual": "L2",
           "variacao": 0,
@@ -229,6 +229,22 @@
         },
         {
           "posicao": 8,
+          "nome": "EDUARDA OLIVEIRA DE OLIVEIRA",
+          "turma": "51",
+          "leituraAtual": "L2",
+          "variacao": 0,
+          "destaque": false
+        },
+        {
+          "posicao": 9,
+          "nome": "BERNARDO RIBEIRO FRAGA",
+          "turma": "51",
+          "leituraAtual": "L2",
+          "variacao": 0,
+          "destaque": false
+        },
+        {
+          "posicao": 10,
           "nome": "ANA LUISA SANTOS DE FRAGA",
           "turma": "41",
           "leituraAtual": "L2",
@@ -236,7 +252,7 @@
           "destaque": false
         },
         {
-          "posicao": 9,
+          "posicao": 11,
           "nome": "ALICE FLORES DA SILVA",
           "turma": "41",
           "leituraAtual": "L2",
@@ -244,7 +260,7 @@
           "destaque": false
         },
         {
-          "posicao": 10,
+          "posicao": 12,
           "nome": "GUILHERME TRINDADE SOARES",
           "turma": "41",
           "leituraAtual": "L2",
@@ -252,7 +268,7 @@
           "destaque": false
         },
         {
-          "posicao": 11,
+          "posicao": 13,
           "nome": "LARISSA DA LUZ SILVA",
           "turma": "51",
           "leituraAtual": "L2",
@@ -260,7 +276,7 @@
           "destaque": false
         },
         {
-          "posicao": 12,
+          "posicao": 14,
           "nome": "MURILO NUNES MAIA",
           "turma": "41",
           "leituraAtual": "L2",
@@ -268,7 +284,7 @@
           "destaque": false
         },
         {
-          "posicao": 13,
+          "posicao": 15,
           "nome": "EMANUELLE PRATES GUIMARÃES",
           "turma": "41",
           "leituraAtual": "L2",
@@ -276,7 +292,15 @@
           "destaque": false
         },
         {
-          "posicao": 14,
+          "posicao": 16,
+          "nome": "EDUARDA CHAGAS MEDINA",
+          "turma": "51",
+          "leituraAtual": "L2",
+          "variacao": 0,
+          "destaque": false
+        },
+        {
+          "posicao": 17,
           "nome": "MIGUEL MACHADO ARAÚJO",
           "turma": "41",
           "leituraAtual": "L2",
@@ -284,7 +308,7 @@
           "destaque": false
         },
         {
-          "posicao": 15,
+          "posicao": 18,
           "nome": "ALANA IRIBARREM DE VARGAS",
           "turma": "51",
           "leituraAtual": "L2",
@@ -292,7 +316,7 @@
           "destaque": false
         },
         {
-          "posicao": 16,
+          "posicao": 19,
           "nome": "CLÉVERSON GOMES DA SILVA",
           "turma": "41",
           "leituraAtual": "L2",
@@ -300,32 +324,8 @@
           "destaque": false
         },
         {
-          "posicao": 17,
-          "nome": "BÁRBARA DOS SANTOS CLITO DA SILVA",
-          "turma": "41",
-          "leituraAtual": "L2",
-          "variacao": 0,
-          "destaque": false
-        },
-        {
-          "posicao": 18,
-          "nome": "MELISSA DE SOUZA CASTRO",
-          "turma": "41",
-          "leituraAtual": "L2",
-          "variacao": 0,
-          "destaque": false
-        },
-        {
-          "posicao": 19,
-          "nome": "LIVIA SILVA CAMPOS",
-          "turma": "41",
-          "leituraAtual": "L2",
-          "variacao": 0,
-          "destaque": false
-        },
-        {
           "posicao": 20,
-          "nome": "LUDMILA DE BITENCOURTE VIEGAS",
+          "nome": "BÁRBARA DOS SANTOS CLITO DA SILVA",
           "turma": "41",
           "leituraAtual": "L2",
           "variacao": 0,

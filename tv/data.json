@@ -1,7 +1,7 @@
 {
   "ok": true,
   "somente_leitura": true,
-  "atualizado_em": "2026-12-04T08:58:27.811Z",
+  "atualizado_em": "2026-12-04T17:50:42.612Z",
   "categorias": [
     {
       "categoria": 1,
@@ -229,30 +229,38 @@
         },
         {
           "posicao": 8,
-          "nome": "KEMILLI LEMOS DA SILVA",
-          "turma": "51",
+          "nome": "ISABELLA EBERTZ KOVASKI",
+          "turma": "61",
           "leituraAtual": "L2",
-          "variacao": 0,
+          "variacao": 21,
           "destaque": false
         },
         {
           "posicao": 9,
-          "nome": "EDUARDA OLIVEIRA DE OLIVEIRA",
+          "nome": "KEMILLI LEMOS DA SILVA",
           "turma": "51",
           "leituraAtual": "L2",
-          "variacao": 0,
+          "variacao": -1,
           "destaque": false
         },
         {
           "posicao": 10,
-          "nome": "ARTHUR MARTIN GAMA",
-          "turma": "61",
+          "nome": "EDUARDA OLIVEIRA DE OLIVEIRA",
+          "turma": "51",
           "leituraAtual": "L2",
-          "variacao": 15,
+          "variacao": -1,
           "destaque": false
         },
         {
           "posicao": 11,
+          "nome": "ARTHUR MARTIN GAMA",
+          "turma": "61",
+          "leituraAtual": "L2",
+          "variacao": -1,
+          "destaque": false
+        },
+        {
+          "posicao": 12,
           "nome": "BERNARDO RIBEIRO FRAGA",
           "turma": "51",
           "leituraAtual": "L2",
@@ -260,7 +268,7 @@
           "destaque": false
         },
         {
-          "posicao": 12,
+          "posicao": 13,
           "nome": "ANA LUISA SANTOS DE FRAGA",
           "turma": "41",
           "leituraAtual": "L2",
@@ -268,7 +276,7 @@
           "destaque": false
         },
         {
-          "posicao": 13,
+          "posicao": 14,
           "nome": "ALICE FLORES DA SILVA",
           "turma": "41",
           "leituraAtual": "L2",
@@ -276,7 +284,7 @@
           "destaque": false
         },
         {
-          "posicao": 14,
+          "posicao": 15,
           "nome": "GUILHERME TRINDADE SOARES",
           "turma": "41",
           "leituraAtual": "L2",
@@ -284,7 +292,15 @@
           "destaque": false
         },
         {
-          "posicao": 15,
+          "posicao": 16,
+          "nome": "GYAN PAULO TELES GOULART",
+          "turma": "61",
+          "leituraAtual": "L2",
+          "variacao": -1,
+          "destaque": false
+        },
+        {
+          "posicao": 17,
           "nome": "LARISSA DA LUZ SILVA",
           "turma": "51",
           "leituraAtual": "L2",
@@ -292,7 +308,7 @@
           "destaque": false
         },
         {
-          "posicao": 16,
+          "posicao": 18,
           "nome": "MURILO NUNES MAIA",
           "turma": "41",
           "leituraAtual": "L2",
@@ -300,7 +316,7 @@
           "destaque": false
         },
         {
-          "posicao": 17,
+          "posicao": 19,
           "nome": "EMANUELLE PRATES GUIMARÃES",
           "turma": "41",
           "leituraAtual": "L2",
@@ -308,24 +324,8 @@
           "destaque": false
         },
         {
-          "posicao": 18,
-          "nome": "EDUARDA CHAGAS MEDINA",
-          "turma": "51",
-          "leituraAtual": "L2",
-          "variacao": -1,
-          "destaque": false
-        },
-        {
-          "posicao": 19,
-          "nome": "MIGUEL MACHADO ARAÚJO",
-          "turma": "41",
-          "leituraAtual": "L2",
-          "variacao": -1,
-          "destaque": false
-        },
-        {
           "posicao": 20,
-          "nome": "ALANA IRIBARREM DE VARGAS",
+          "nome": "EDUARDA CHAGAS MEDINA",
           "turma": "51",
           "leituraAtual": "L2",
           "variacao": -1,

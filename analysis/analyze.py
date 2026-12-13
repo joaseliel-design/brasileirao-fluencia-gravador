@@ -47,7 +47,12 @@ def bridge(action, **payload):
                 )
 
             if not data.get("ok"):
-                raise RuntimeError(data.get("error") or f"Bridge error in {action}")
+                error = str(data.get("error") or f"Bridge error in {action}")
+                # The queue lock timed out before the next job could be claimed.
+                # Retry only this explicit error on next; other errors stay fatal.
+                if action == "next" and "lock timeout" in error.lower():
+                    raise BridgeTransientError(error)
+                raise RuntimeError(error)
 
             return data
 
